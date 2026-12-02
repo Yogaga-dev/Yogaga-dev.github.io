@@ -2665,3 +2665,5 @@ Pubnative.net, 1008770, RESELLER, d641df8625486a7b
 admatic.de, ade-pub-1044423220, RESELLER, uufps1dh5stc6euk
 152media.info, 152M491, RESELLER
 adyoulike.com, 721f20f70910d379981dc19ec5da709f, RESELLER
+
+google.com, pub-6005504936572323, DIRECT, f08c47fec0942fa0
